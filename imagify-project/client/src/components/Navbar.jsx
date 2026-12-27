@@ -16,7 +16,7 @@ const Navbar = () => {
         <div>
             {user ? (
                 <div className='flex justify-between items-center gap-2 sm:gap-3 md:gap-5 lg:gap-7'>
-                    <button className='flex justify-between items-center gap-2 sm:gap-3 md:gap-5 lg:gap-7 bg-blue-200 text-black py-2 px-7 sm:px-10 text-medium rounded-3xl hover:scale-105 transition-all duration-700'>
+                    <button onClick={()=>navigate('/buy')} className='flex justify-between items-center gap-2 sm:gap-3 md:gap-5 lg:gap-7 bg-blue-200 text-black py-2 px-7 sm:px-10 text-medium rounded-3xl hover:scale-105 transition-all duration-700'>
                         <img src={assets.credit_star} alt="Credit_Star" className='w-5 ' />
                         <p className='text-sm font-medium text-grey-600'>Credit Left: 100</p>
                     </button>
