@@ -1,0 +1,39 @@
+import React from "react";
+import { testimonialsData } from "../assets/assets";
+import { assets } from "../assets/assets";
+const Testimonial = () => {
+  return (
+    <div className="flex flex-col items-center justify-center my-20 py-12">
+      <h1 className="text-3xl sm:text-4xl font-bold text-center">
+        Customer Testimonials
+      </h1>
+      <p className="text-grey-500 text-center mb-12">
+        What Our Customers Say About Us
+      </p>
+
+
+
+      <div className='flex flex-wrap gap-6'>
+
+        {testimonialsData.map((testimonial, index) => (
+            <div key={index} className='bg-white/20 p-12 rounded-lg shadow-md order w-80 m-auto cursor-pointer hover:scale-[1.02] transition-all'>
+                <div className="flex flex-col items-center justify-center gap-2">
+                    <img src={testimonial.image} alt="Customer" className="w-14  rounded-full" />
+                    <h2 className="text-xl font-semibold mt-3" >{testimonial.name}</h2>
+                    <p className="text-grey-500 mb-4">{testimonial.role}</p>
+                    <p className="text-grey-500">{testimonial.testimonial}</p>
+                    <div className="flex mb-4">
+                        {Array(testimonial.stars).fill().map((item, index) => (
+                           <img key={index} src={assets.rating_star} alt="Rating Star" />
+                        ))}
+                    </div>
+                    <p className="text-grey-500 text-sm text-center">{testimonial.text}</p>
+                </div>
+            </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default Testimonial;
