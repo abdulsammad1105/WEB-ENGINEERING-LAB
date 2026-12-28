@@ -3,7 +3,7 @@ import Header from '../components/Header'
 import Steps from '../components/Steps'
 import Description from '../components/Description'
 import Testimonial from '../components/Testimonial'
-
+import Generatebtn from '../components/Generatebtn'
 const Home = () => {
   return (
     <div>
@@ -11,6 +11,7 @@ const Home = () => {
       <Steps/>
       <Description/>
       <Testimonial/>
+      <Generatebtn/>
     </div>
   )
 }
